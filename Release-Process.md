@@ -5,6 +5,6 @@
 Then check if your current version of Xcode supports this , most of the time it is because of this issue as in native-iOS you get a clear message of Swift Incompatibility but here you get a library not found.
 - Now once you have confirmed everything is alright delete the contents of the derived folder and build i.e if you have changed the framework by any chance as the files of the previous framework remains in derived data and this intern causes Swift Incompatibility issue (in this case yes but not in the former - I know this is wierd)
 - Run the example app and if all's well create an account of npm.
-- Get yourself access to React-Native-Razorpay repo by contacting Pranav and then login using npm login in your terminal
+- Get yourself access to React-Native-Razorpay repo then login using npm login in your terminal
 - Finally run npm publish.
  
