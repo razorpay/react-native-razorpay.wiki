@@ -1,4 +1,7 @@
-## Steps :- 
+## Note:-
+- Check whether there is a post install install script , if so verify its credibility but as of now you can remove it.This is very important as the script tries to download frameworks from an old URL after your package has finished installing leading to an obsolete package.
+
+### Steps :- 
 
 - Setup React-Native on your system.Two things to keep in mind while doing so , don't stop the terminal which creating a build and secondly make sure you don't have a script in .profile or .bash_profile as I spent hours trying to figure out why my react-native run-iOS command was failing.Another common issue is getting a .h file not found error , if you get this error it is because you have cloned the repo for the first time and have not run npm install yet so to fix this go to the folder containing package.json and run npm install it'll fix this issue for you.
 - Secondly once you setup react-native you might get a dyld:library not found error , if you have not added a framework it makes sense but if you have done so then the cause if different.To fix this first check on which version your framework has been compiled with by pressing cmd+o on the framework and opening the header file.
