@@ -6,6 +6,8 @@
 3. In XCode, in the project navigator, select your project. Add
 `libRazorpayCheckout.a` to your project's `Build Phases` ➜ `Link Binary With Libraries`
 4. Run your project (`⌘+R`)
+5.In case you get a symbols not found error , go to settings of the main project , find framework search paths and add the following $(PROJECT_DIR)/../node_modules/react-native-razorpay/ios/
+6.Also make sure the razorpay framework is added in the embedded binaries section and you have always embed Swift Standard Binaries set to yes in build settings. 
 
 ### Android
 
