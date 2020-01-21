@@ -1,13 +1,12 @@
 ### iOS
 
-1. In XCode, in the project navigator, right click `Libraries` ➜
-   `Add Files to [your project's name]`
-2. Go to `node_modules` ➜ `react-native-razorpay` and add `RazorpayCheckout.xcodeproj`
-3. In XCode, in the project navigator, select your project. Add
-   `libRazorpayCheckout.a` to your project's `Build Phases` ➜ `Link Binary With Libraries`
-4. Run your project (`⌘+R`)
-5. In case you get a symbols not found error , go to settings of the main project , find framework search paths
-   and add the following $(PROJECT_DIR)/../node_modules/react-native-razorpay/ios/
+1. `$ npm i react-native-razorpay --save` // Install the Razorpay React Native Standard SDK using the npm command.
+
+2. `react-native link react-native-razorpay` // Link the SDK with React Native Project using Xcode.
+
+3. Drag the `Razorpay.framework` file from the Libraries folder and drop it under the root folder, for more info follow [this link](https://razorpay.com/docs/payment-gateway/react-native-integration/standard/#step-2---link-the-sdk-with-react),
+after this go to **Target** > **General Settings**> **Framework, Libraries and Embedded Content** section, set the **Embed** status of Razorpay.framework to **Embed & Sign**. 
+
 6. Also make sure the razorpay framework is added in the embedded binaries section and you have Always Embed Swift 
    Standard Binaries set to yes in build settings. 
 
