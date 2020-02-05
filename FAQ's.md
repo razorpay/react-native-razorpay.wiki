@@ -1,7 +1,7 @@
 ## This is a WIP FAQ for Razorpay | Frequently asked questions about the Razorpay Checkout
 
 These FAQ's include usually faced integration problems of Razorpay.
-## FAQ
+
 **Question:** What should you do if you see the following error? 
 ```
 dyld: Library not loaded: @rpath/libswiftCoreGraphics.dylib
