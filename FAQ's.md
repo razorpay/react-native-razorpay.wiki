@@ -11,9 +11,9 @@ dyld: Library not loaded: @rpath/libswiftCoreGraphics.dylib
 
 **Answer:** 
 
-1. To workaround this issue, set the `Embedded Content Contains Swift Code (EMBEDDED_CONTENT_CONTAINS_SWIFT)` build setting to YES in your app. 
+1. To work around this issue, set the `Embedded Content Contains Swift Code (EMBEDDED_CONTENT_CONTAINS_SWIFT)` build setting to YES in your app. 
 
-For more info you can follow this link - https://developer.apple.com/library/archive/qa/qa1881/_index.html
+For more info, you can follow this link - https://developer.apple.com/library/archive/qa/qa1881/_index.html
 
 2. Ensure that you have the framework added in **Frameworks, Libraries, and Embed Content** under **Target settings - General**. Change **Embed status** from - **'Do not Embed'** to **'Embed & Sign'**.
 
@@ -22,7 +22,7 @@ For more info you can follow this link - https://developer.apple.com/library/arc
 ##
 **Proguard Rules:** Verify that you have already installed CocoaPods.
 
-If you are using proguard for your builds, you need to add following lines to proguard files
+If you are using proguard for your builds, you need to add the following lines to proguard files
 
 ```
 -keepattributes *Annotation*
@@ -53,5 +53,10 @@ or
  **Answer:**  refer this link - https://github.com/razorpay/react-native-razorpay#manual
 ##
 
+**Question:** What is the process for raising a request for a new feature? 
+
+**Answer:** If you think of a new feature that can add more values or if that should be included in our plugin, please raise a pull request or create a feature request from **New Issue** -> **Feature Request**.
+
+##
 
 Follow this link if you want more FAQ's or if your issue is not reported here - https://razorpay.com/docs/payment-gateway/ios-integration/faq/
