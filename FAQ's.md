@@ -53,6 +53,11 @@ or
  **Answer:**  refer this link - https://github.com/razorpay/react-native-razorpay#manual
 ##
 
+**Question:** How to update existing **'razorpay-pod'**?
+
+ **Answer:**  Go to **iOS** folder in your project, run **'pod update'** for updating all the pods, if you don't want to update all pods then run **'pod update razorpay-pod'**
+##
+
 **Question:** What is the process for raising a request for a new feature? 
 
 **Answer:** If you think of a new feature that can add more values or if that should be included in our plugin, please raise a pull request or create a feature request from **New Issue** -> **Feature Request**.
