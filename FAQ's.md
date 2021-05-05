@@ -43,6 +43,18 @@ or
 
  **Answer:**  refer this link - https://github.com/razorpay/react-native-razorpay#for-react-native-060
 ##
+
+**Question:** Why I am not able to compile the plugin for release version but it works for debug mode?
+
+or 
+
+**Question:** When trying to create a project archive, it's failing but the build works fine on the simulator. 
+
+
+ **Answer:**  To work around this issue set the `Build Active Architecture Only` to `YES` for both `debug` and `release`. You can find this option in your projects `Build Settings`.
+
+##
+
 **Question:** How to integrate for 0.59 and below react-native versions?
 
  **Answer:**  refer this link - https://github.com/razorpay/react-native-razorpay#for-react-native-059-and-lower
