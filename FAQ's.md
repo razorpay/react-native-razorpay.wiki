@@ -76,4 +76,23 @@ or
 
 ##
 
+**Question:** In the new M1 MacBook laptop I am not able to compile the React Native Razorpay plugin for release mode?
+
+**Answer:** There are new changes introduced in Xcode 12, due to which you can see this issue in your build process. 
+
+1. Use [Rosetta 2](https://support.apple.com/en-us/HT211861) for launching the app on your Mac. 
+
+2. Add these lines to Podfile - 
+
+```
+post_install do |installer|
+    installer.pods_project.build_configurations.each do |config|
+      config.build_settings["EXCLUDED_ARCHS[sdk=iphonesimulator*]"] = "arm64"
+    end
+  End
+```
+[Click here](https://khushwanttanwar.medium.com/xcode-12-compilation-errors-while-running-with-ios-14-simulators-5731c91326e9) for more details.
+
+##
+
 Follow this link if you want more FAQ's or if your issue is not reported here - https://razorpay.com/docs/payment-gateway/ios-integration/faq/
