@@ -6,35 +6,39 @@ _Last scored: 2026-05-05_
 
 ## Score Summary
 
-| Pillar           | Score | /Max     | %      | Band        |
-|------------------|-------|----------|--------|-------------|
-| Context          | 4     | /40      | 10.0%  | Needs Work  |
-| Codebase Quality | 5     | /40      | 12.5%  | Needs Work  |
-| Testing          | 5     | /40      | 12.5%  | Needs Work  |
-| **Aggregate**    | **14**| **/120** | **11.7%** | **Needs Work** |
+| Pillar | Score | /Max | % | Band |
+| --- | --- | --- | --- | --- |
+| Context | 4 | /40 | 10.0% | Needs Work |
+| Codebase Quality | 5 | /40 | 12.5% | Needs Work |
+| Testing | 5 | /40 | 12.5% | Needs Work |
+| **Aggregate** | **14** | **/120** | **11.7%** | **Needs Work** |
+
+---
 
 ## Sub-criterion Breakdown
 
-| #   | Sub-criterion         | Score | Max  | Key Evidence |
-|-----|-----------------------|-------|------|--------------|
-| C1  | AGENTS.md & CLAUDE.md | 4     | /20  | `CLAUDE.md` exists with detailed architecture and runnable commands (iOS/Android build, test commands). `AGENTS.md` is missing — no symlink relationship. Run `/fe-agent-ready:init` to generate `AGENTS.md` and establish the symlink. |
-| C2  | Skills                | 0     | /20  | No `.agents/skills/` or `.claude/skills/` directories found — zero skills defined. Run `/fe-agent-ready:init` to scaffold required skills (devstack, ui-review, code-security). |
-| Q1  | Agentic Reviews       | 0     | /20  | No `.github/workflows/` directory (only ISSUE_TEMPLATE, dependabot.yml, pull_request_template.md). No `rcore-integration.yml`. No `ai_pr_reviewer_config.toml`. Onboard this repo to Slash PR Reviewer to enable agentic code review. |
-| Q2  | Navigation Guidelines | 5     | /5   | `CLAUDE.md` has a concrete "Three-Layer Bridge Architecture" section with directory-specific guidance, a "Key Files" list with exact paths, and platform-specific notes. |
-| Q3  | Blade Coverage        | 0     | /15  | `react-native-razorpay` is a native SDK — not a consumer web app and not in the Blade consumer projects map. Blade is not a dependency. N/A. |
-| T1  | UT Coverage           | 5     | /20  | Test config (`jest.config.js`) and one test file (`App.test.tsx`) found in `sampleApps/NewArchSample/`. The main package itself has no test infrastructure. No coverage threshold configured; no coverage reports available. Add unit tests to the main library code. |
-| T2  | E2E Coverage          | 0     | /20  | No Cypress, Playwright, Detox config, or `e2e/` directories found anywhere in the repo. No E2E tests exist. |
+| # | Sub-criterion | Score | Max | Key Evidence |
+| --- | --- | --- | --- | --- |
+| C1 | AGENTS.md & CLAUDE.md | 4 | /20 | `CLAUDE.md` exists with good architecture docs and runnable commands (dev, test, iOS/Android). `AGENTS.md` is missing and no symlink between the two. Run `/fe-agent-ready:init` to generate `AGENTS.md` and link them. |
+| C2 | Skills | 0 | /20 | Neither `.agents/skills/` nor `.claude/skills/` directories exist — no skills configured. Run `/fe-agent-ready:init` to scaffold devstack, ui-review, and code-security skills. |
+| Q1 | Agentic Reviews | 0 | /20 | No `.github/workflows/` directory found. No `rcore-integration.yml`, no devstack auto-deploy workflow, no `ai_pr_reviewer_config.toml`. Onboard the repo to Slash PR Reviewer to get rCore integration and AI-powered PR reviews. |
+| Q2 | Navigation Guidelines | 5 | /5 | `CLAUDE.md` has concrete architecture guidance: three-layer bridge pattern, key files with paths, iOS/Android specific directories, event flow diagram, and new architecture patterns. |
+| Q3 | Blade Coverage | 0 | /15 | Blade (`@razorpay/blade`) is not a dependency in `package.json` — this is a React Native SDK library, not a UI app. N/A. |
+| T1 | UT Coverage | 5 | /20 | Jest config and one test file found (`sampleApps/NewArchSample/__tests__/App.test.tsx`). No coverage thresholds configured, no coverage reports found. Add coverage collection to jest config and aim for >50% coverage. |
+| T2 | E2E Coverage | 0 | /20 | No Cypress, Playwright, Detox configs or E2E test directories found. Consider adding Detox for React Native E2E testing. |
+
+---
 
 ## Recommendations
 
-**Critical** (biggest score impact):
-- `AGENTS.md` is missing — run `/fe-agent-ready:init` to create it and symlink with `CLAUDE.md` (+16 pts possible)
-- No GitHub Actions CI workflows exist — add CI and onboard to rCore integration (+10 pts)
+**Critical** _(biggest score impact)_
+- Add `AGENTS.md` and symlink it with `CLAUDE.md` — run `/fe-agent-ready:init`
+- Onboard to Slash PR Reviewer to get rCore integration (+10 points)
 
-**High:**
-- No skills defined — run `/fe-agent-ready:init` to scaffold `devstack`, `ui-review`, `code-security` skills (+10 pts possible)
-- No E2E tests — consider adding Detox or similar React Native E2E framework (+5 pts minimum)
-- No unit tests in the main library code — only a sample app render test exists (+5 pts minimum)
+**High**
+- Add skills (devstack, ui-review, code-security) via `/fe-agent-ready:init` — worth up to +10 more
+- Expand unit tests beyond the sample app and configure coverage reporting — potential +10–15 points
+- Add E2E tests using Detox for React Native — potential +5–20 points
 
-**Medium:**
-- Onboard to Slash PR Reviewer and add `ai_pr_reviewer_config.toml` with custom guidelines (+5 pts)
+**Medium**
+- Add `ai_pr_reviewer_config.toml` with custom PR review guidelines (+5)
