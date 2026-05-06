@@ -8,10 +8,10 @@ _Last scored: 2026-05-06_
 
 | Pillar           | Score | /Max     | %      | Band         |
 | ---------------- | ----- | -------- | ------ | ------------ |
-| Context          | 4     | /40      | 10.0%  | Needs Work   |
-| Codebase Quality | 5     | /40      | 12.5%  | Needs Work   |
-| Testing          | 5     | /40      | 12.5%  | Needs Work   |
-| **Aggregate**    | **14**| **/120** | **11.7%** | **Needs Work** |
+| Context          | 4     | /40      | 10.0%  | Not Ready   |
+| Codebase Quality | 5     | /40      | 12.5%  | Not Ready   |
+| Testing          | 5     | /40      | 12.5%  | Not Ready   |
+| **Aggregate**    | **14**| **/120** | **11.7%** | **Not Ready** |
 
 ---
 
